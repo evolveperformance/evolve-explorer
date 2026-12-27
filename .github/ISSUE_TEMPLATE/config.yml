@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem privately
+    url: https://github.com/evolveperformance/evolve-explorer/security/policy
+    about: Security problems never belong in a public issue. This page explains the private ways.
+  - name: Contact Evolve Performance
+    url: https://evolveperf.com/contact
+    about: Discord and email, for questions that are neither a bug nor an idea.

@@ -1,0 +1,43 @@
+name: Idea
+description: Suggest something Evolve should do
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please search the existing issues first. If your idea is already there, add a thumbs-up to it: that shows how many people want it.
+
+        **Everything you write here is public.** Please leave out private data, also in screenshots.
+  - type: dropdown
+    id: component
+    attributes:
+      label: Which part is it about?
+      options:
+        - File windows
+        - Desktop
+        - Open and Save dialogs
+        - Taskbar, Start or search
+        - Evolve Settings (look and behavior of Evolve)
+        - System Settings (Windows settings pages)
+        - Evolve Store
+        - Setup, update or uninstall
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What do you want to do, and what gets in the way today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What should Evolve do?
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: Pictures, or how another program does it.
