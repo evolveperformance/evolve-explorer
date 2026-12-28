@@ -2,6 +2,28 @@
 
 What changed in each version of Evolve Explorer. The newest version is at the top.
 
+## [0.4.0-alpha] - 2026-12-28
+
+This release adds desktops you can switch with Win+Tab, and right-click menus and keyboard shortcuts you can change yourself.
+
+### Added
+
+- **Desktops in Win+Tab**, while Evolve is your Windows desktop. Create a desktop, switch to it, or drag a window onto another one; each shows a live picture of its windows. **Win+Ctrl+D** makes a new one, **Win+Ctrl+Left** and **Right** switch, and **Win+Ctrl+F4** closes one without closing its apps. Desktops last until you sign out or the taskbar restarts.
+- **Change the right-click menus** in **Evolve Settings > Menus**: move, hide and add commands, separately for each place. You can reset each menu.
+- **Change the keyboard shortcuts** of file windows and the desktop in **Evolve Settings > Menus > Keyboard shortcuts**. It tells you when a shortcut is already taken.
+- **Evolve logo** as a picture for the Start button. The four tiles stay the default.
+
+### Changed
+
+- ZIP and other archive files have a folder icon with a zipper, and folders look the same on the desktop, in file windows and on the taskbar.
+- Delete and Empty Recycle Bin questions grow with their text. When a text does not fit, a scroll mark shows that there is more.
+- The check of a downloaded file keeps its results and buttons in view when the file name is long.
+- The questions about running Evolve at sign-in and about changing a Windows setting are worded more clearly.
+
+### Fixed
+
+- In a split window, Delete, Cut, Rename and other file shortcuts always act on the file list you are using. Before, a click on an empty part of the other side's address bar could make them act on the files selected there.
+
 ## [0.3.0-alpha] - 2026-12-27
 
 This is the first public release. It brings ready-made looks for the taskbar and window previews you can drag. Setup, updates and error messages now say in plain words what happens. It also fixes the desktop not coming back after an update or after **End task**.

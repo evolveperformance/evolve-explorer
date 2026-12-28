@@ -29,6 +29,12 @@ Keep the full-width bar, switch to a floating dock, or pick one of six ready-mad
 
 ![The dock with a grown icon and the preview of an open picture above it](media/dock.jpg)
 
+## Several desktops with Win+Tab
+
+Press <kbd>Win</kbd>+<kbd>Tab</kbd> to see your open windows and desktops. Make a new desktop, switch to another one, or drag a window onto it.
+
+![Win+Tab with three open windows, two desktops and the button for a new desktop](media/desktops.jpg)
+
 ## Start, with your places next to your apps
 
 Your apps are on the left, and six places you choose are on the right. Type to find apps and settings.
@@ -47,11 +53,17 @@ See pictures, text, Office files and the first page of a PDF without opening an 
 
 ![A picture shown large over the folder it is in](media/quick-preview.jpg)
 
+## Your own right-click menus and shortcuts
+
+Move, hide and add commands in the right-click menus, and change the keyboard shortcuts of file windows and the desktop.
+
+![The menu editor in Evolve Settings with the list of commands and a live preview of the menu](media/menus.jpg)
+
 ## Your picture, on the desktop and behind your files
 
 Use a picture, a GIF or a video as the background. File windows, the taskbar and Start can take on matching colors.
 
-The pictures on this page show Evolve Explorer 0.3.0 with its normal dark colors. The dock is an option you can switch on. The wallpaper and the sample pictures are our own and are not included.
+The pictures on this page show Evolve Explorer 0.3.0 and 0.4.0 with their normal dark colors. The dock is an option you can switch on. The wallpaper and the sample pictures are our own and are not included.
 
 ## Memory at idle
 
@@ -153,7 +165,10 @@ Windows itself and the programs you start make their own connections. This list 
 ## Known limits
 
 - This is an alpha. Most changes were checked by automated tests, not by hand on many different PCs.
-- Notifications from modern apps and virtual desktops still belong to Windows.
+- Notifications from modern apps still belong to Windows.
+- The desktops in Win+Tab are Evolve's own. They last until you sign out or the taskbar restarts, and Windows' own virtual desktops are not shown.
+- After you make a new desktop in Win+Tab and switch back, another window than the one you used last can be active. Click the window you want to use.
+- On a new, empty desktop, a window that a program opens by itself in the background can start behind the desktop. Its button is in the taskbar.
 - Some apps that belong to Windows cannot start while Evolve is the desktop. Evolve brings its own Calculator, Clock, Photos, Media Player, Camera and Snip, and marks other apps that cannot start.
 - A Microsoft Store link that another program hands straight to Windows still goes to the Microsoft Store app and fails while Evolve is the desktop.
 - Screen recording and screen sharing programs may fail to capture a whole monitor while Evolve is the desktop.
