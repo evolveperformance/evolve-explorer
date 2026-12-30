@@ -2,6 +2,29 @@
 
 What changed in each version of Evolve Explorer. The newest version is at the top.
 
+## [0.5.0-alpha] - 2026-12-30
+
+This release adds a wallpaper gallery and turns the taskbar widgets into small panels you can use.
+
+### Added
+
+- **Wallpaper gallery** in **Evolve Settings > Wallpapers** and in **System Settings > Personalization > Background**. See your pictures, GIFs and videos as thumbnails, preview one and apply it to all displays or to a single one. Files you add are copied into your library, and the originals stay where they are.
+- **Favorites**: mark a wallpaper with the heart, or press **F**.
+- **Discover** in the gallery: free live wallpapers from NASA, Wikimedia Commons and the Lumen collection, sorted by topic. Evolve contacts these sites only when you open Discover, or Favorites with wallpapers you have not downloaded.
+- **Widget panels** on the taskbar. Point at a widget to see details and controls: play, pause and seek music, use the stopwatch and focus timer, or change the brightness. To keep the simple tooltips, turn off **Evolve Settings > Taskbar > Widgets > Show controls on hover**.
+
+### Changed
+
+- The music player takes its colors from the album cover.
+- The sound, network, language and clock panels have a new look and open with one click. The microphone page shows a chart of the last few seconds.
+- **Start** has a wider app list and flat, clearer Quick places, and shows how full your drive is in percent.
+- **System Settings** can change the picture on the Start button too. The four tiles stay the default.
+
+### Fixed
+
+- The taskbar no longer crashes when a music player closes while its controls are updating.
+- The brightness widget sets exactly the value you choose, also after you changed the brightness on the display itself.
+
 ## [0.4.0-alpha] - 2026-12-28
 
 This release adds desktops you can switch with Win+Tab, and right-click menus and keyboard shortcuts you can change yourself.

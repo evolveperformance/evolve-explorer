@@ -32,7 +32,7 @@ body:
     attributes:
       label: Evolve version
       description: Shown in Evolve Settings > About.
-      placeholder: "0.4.0 alpha"
+      placeholder: "0.5.0 alpha"
     validations:
       required: true
   - type: dropdown

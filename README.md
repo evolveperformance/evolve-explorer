@@ -29,6 +29,12 @@ Keep the full-width bar, switch to a floating dock, or pick one of six ready-mad
 
 ![The dock with a grown icon and the preview of an open picture above it](media/dock.jpg)
 
+## Widgets you can use
+
+Point at a widget on the taskbar to open its panel. Play and seek music, or start the stopwatch or a focus timer.
+
+![The taskbar with the open music panel in the colors of the album cover](media/widgets.jpg)
+
 ## Several desktops with Win+Tab
 
 Press <kbd>Win</kbd>+<kbd>Tab</kbd> to see your open windows and desktops. Make a new desktop, switch to another one, or drag a window onto it.
@@ -61,9 +67,11 @@ Move, hide and add commands in the right-click menus, and change the keyboard sh
 
 ## Your picture, on the desktop and behind your files
 
-Use a picture, a GIF or a video as the background. File windows, the taskbar and Start can take on matching colors.
+Use a picture, a GIF or a video as the background. The wallpaper gallery shows your files, keeps your favorites and finds free live wallpapers from NASA, Wikimedia Commons and the Lumen collection. File windows, the taskbar and Start can take on matching colors.
 
-The pictures on this page show Evolve Explorer 0.3.0 and 0.4.0 with their normal dark colors. The dock is an option you can switch on. The wallpaper and the sample pictures are our own and are not included.
+![The wallpaper gallery in Evolve Settings with a large preview and thumbnails](media/wallpapers.jpg)
+
+The pictures on this page show Evolve Explorer 0.3.0 to 0.5.0 with their normal dark colors. The dock is an option you can switch on. The wallpaper and the sample pictures are our own and are not included.
 
 ## Memory at idle
 
@@ -154,6 +162,7 @@ There is no account and no advertising. These are the connections Evolve makes i
 | **Updates** | Once after each Windows start, on by default. Switch it off in **Evolve Settings > About** | Our servers `updates.evolveperf.com` and `212.132.124.69` receive your IP address and your Evolve version |
 | **Anonymous reports** | About once a day, **only if you switch them on** | Evolve and Windows version, basic hardware, which Evolve switches are on, and the models of connected mice, keyboards and headsets, under a random number. No files, file names, user name, PC name or serial numbers. [Everything in detail](docs/REPORTS.md) |
 | **Evolve Store** | When you use it | Microsoft's catalog receives your searches, the pages you open, your region and your language. Apps come from Microsoft or from their publisher |
+| **Discover in the wallpaper gallery** | Only when you open Discover, or Favorites with wallpapers you have not downloaded | NASA, Wikimedia and GitHub (for the Lumen collection) receive your IP address, the topic or wallpaper you open, and the name and version of Evolve |
 | **Calendar and account widgets** | Only if you add the widget and set it up | The service you chose receives your key or link, directly from your PC. Keys and private calendar links are stored encrypted for your Windows account |
 | **Claude widget** | Only if you add it | It uses the sign-in that Claude Code saved on this PC to ask Anthropic for your usage |
 | **Clock** | Only if you switch it on in System Settings | The time servers `time.cloudflare.com` and `time.nist.gov` receive the time request |
@@ -169,6 +178,7 @@ Windows itself and the programs you start make their own connections. This list 
 - The desktops in Win+Tab are Evolve's own. They last until you sign out or the taskbar restarts, and Windows' own virtual desktops are not shown.
 - After you make a new desktop in Win+Tab and switch back, another window than the one you used last can be active. Click the window you want to use.
 - On a new, empty desktop, a window that a program opens by itself in the background can start behind the desktop. Its button is in the taskbar.
+- You cannot reach the widget panels on the taskbar with the keyboard alone yet.
 - Some apps that belong to Windows cannot start while Evolve is the desktop. Evolve brings its own Calculator, Clock, Photos, Media Player, Camera and Snip, and marks other apps that cannot start.
 - A Microsoft Store link that another program hands straight to Windows still goes to the Microsoft Store app and fails while Evolve is the desktop.
 - Screen recording and screen sharing programs may fail to capture a whole monitor while Evolve is the desktop.
